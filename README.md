@@ -1,7 +1,8 @@
 # BreathingEarth
 
 Un prototype de jeu où l'on façonne la terre : prends du sable, de l'eau ou de la lave, et dépose-les ailleurs
-pour sauver les villages des inondations, des marées et des coulées de lave. 8 niveaux et un bac à sable.
+pour guider une caravane de nomades à travers les crues, les marées et les coulées de lave, et ramener à la vie
+des arbres géants. 16 niveaux et un bac à sable.
 
 ## Jouer (Windows)
 
