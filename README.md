@@ -15,3 +15,13 @@ Le jeu n'est pas signé numériquement : Windows peut afficher « Windows a prot
 Clique alors sur **Informations complémentaires**, puis **Exécuter quand même**.
 
 Les commandes sont affichées dans le jeu (touche **H** pour montrer ou cacher les panneaux).
+
+## Jouer (Mac)
+
+Pas encore testé sur un vrai Mac : dis-nous si ça marche !
+
+1. Sur la même page, télécharge **BreathingEarth-Mac.tar.gz** et double-clique dessus pour l'extraire.
+2. Lance **BE_prototype.app**. Le jeu n'est pas signé par Apple : macOS le bloque la première fois.
+   Va dans **Réglages Système → Confidentialité et sécurité** et clique sur **Ouvrir quand même**.
+3. Si macOS dit que l'app est « endommagée » : dans le Terminal, tape `xattr -cr ` (avec l'espace),
+   glisse BE_prototype.app dans la fenêtre, puis appuie sur Entrée.
